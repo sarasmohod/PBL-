@@ -1,0 +1,10 @@
+{
+  "name": "MedSync",
+  "description": "A unified, reliable, and intelligent digital healthcare ecosystem.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
